@@ -21,9 +21,6 @@ JoTo est un jeu d'action-aventure en solo qui explore les thèmes de la foi, du 
 - **🌪️ Vent** : Mobilité et contrôle du terrain
 - **🗿 Terre** : Protection et création d'obstacles
 
-### Sorts Combinés
-Fusionnez deux éléments différents pour créer des sorts plus puissants, a vous de les découvrirs !
-
 ## 🌍 Univers
 ### Factions Principales
 - **[[Les Humains]]** : Race dominante contrôlant le monde
