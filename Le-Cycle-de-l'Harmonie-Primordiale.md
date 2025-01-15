@@ -56,3 +56,7 @@ Les semi-humains, en tant que protecteurs de l’équilibre naturel, jouent un r
 
 **Vigilance et Avertissement :**  
 Bien qu’ils ne cherchent pas activement à restaurer l’équilibre, ils peuvent avertir des dangers associés à la maîtrise excessive des éléments. Leur rôle dans l’histoire du jeu pourrait être crucial pour empêcher une personne, comme le héros, de succomber aux effets destructeurs de ce pouvoir.
+
+#### Conclusion
+
+La religion des semi-humains repose sur l'équilibre naturel et l'acceptation du Chaos comme une force primordiale et essentielle à l’harmonie de l'univers. Bien qu'ils ne possèdent pas la maîtrise magique des éléments, leur connexion instinctive avec la nature et leur savoir ancestral leur permettent de jouer un rôle clé dans la préservation de cet équilibre. Si un héros devait un jour maîtriser les quatre éléments, les semi-humains seraient là pour offrir leur sagesse et guider ce pouvoir vers une transformation positive, plutôt que de le laisser sombrer dans la destruction.
