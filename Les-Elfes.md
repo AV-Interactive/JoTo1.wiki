@@ -1,0 +1,9 @@
+Les Elfes figurent parmi les plus grands mystères de ce monde. On raconte qu'ils existent depuis la création elle-même, et bien qu’ils ne soient pas des dieux, leur simple présence inspire une révérence comparable. Leur beauté éthérée, leur grâce inégalée et leur aura mystique suffisent à éveiller autant d’admiration que de crainte.
+
+Ces êtres sont frêles et délicats physiquement, mais ils compensent largement par une puissance magique terrifiante. Certains disent qu’ils incarnent la magie à son état le plus pur, faisant d’eux des entités presque divines. Pourtant, au-delà des rumeurs qui les entourent, l’élite de ce monde connaît leur secret : les Elfes ne sont pas des êtres supérieurs nés d’une volonté divine, mais une sous-espèce des Semi-humains.
+
+Ils seraient le résultat d’un croisement entre des humains et des esprits élémentaires, ce qui explique leur affinité naturelle avec la magie et leur rareté extrême. Ce lien unique avec les esprits leur confère un pouvoir élémentaire incommensurable, mais aussi une fragilité face aux armes et à l'organisation des humains.
+
+Bien qu’ils possèdent une puissance suffisante pour annihiler quiconque les défierait directement, leur nombre est trop faible pour s’opposer aux humains sur le long terme. C’est pourquoi les Elfes vivent isolés, cloîtrés au cœur de leurs forêts ancestrales. Ces forêts ne sont pas de simples refuges : elles agissent comme des barrières naturelles, renforcées par la magie élémentaire des Elfes, rendant toute tentative d’intrusion pratiquement impossible.
+
+Ils préfèrent rester à l’écart, et leur existence est en grande partie un mythe pour le commun des mortels. Les voir est une rareté, et les approcher, un acte téméraire. Mais dans l’intérêt de tous, mieux vaut ne jamais franchir la frontière de leurs territoires.
