@@ -1,0 +1,5 @@
+Les humains sont l'espèce la plus répandue dans le monde. Physiquement, ils ne se distinguent ni par leur résistance, ni par leur force brute, et ils ne possèdent pas de capacités magiques innées. Cependant, leur plus grande qualité réside dans leur adaptabilité et leur ingéniosité.
+
+Contraints d'apprendre et de maîtriser les arts sacrés ou élémentaires pour rivaliser avec les autres espèces, ils compensent leurs faiblesses naturelles par une organisation exceptionnelle et un esprit inventif. Leur intelligence leur a permis de bâtir des cités grandioses, de développer des technologies avancées et de forger des armes dévastatrices.
+
+Grâce à leur nombre, leur discipline et leur capacité à travailler ensemble, les humains ont su s'imposer comme les maîtres de ce monde, dominant les autres espèces par la force de leur civilisation et de leurs armées.
