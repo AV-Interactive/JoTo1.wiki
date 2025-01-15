@@ -1,7 +1,7 @@
 # JoTo - Wiki Officiel
 
 ## 🌟 Présentation
-JoTo est un jeu d'action-aventure en solo qui explore les thèmes de la foi, du pouvoir et de la corruption dans un monde fantasy sombre. En tant que fidèle de [[L'Ordre de l'Aube Éthérée]], vous découvrirez que la vérité derrière votre religion parfaite cache des secrets bien plus sombres.
+JoTo est un jeu d'action-aventure en solo qui explore les thèmes de la foi, du pouvoir et de la corruption dans un monde fantasy sombre. En tant que fidèle de [[L’Ordre de l’Aube Éthérée]], vous découvrirez que la vérité derrière votre religion parfaite cache des secrets bien plus sombres.
 
 ## 🎮 Caractéristiques du Gameplay
 - **Système de Progression Temporel** : Débloquez de nouvelles capacités au fil des jours
