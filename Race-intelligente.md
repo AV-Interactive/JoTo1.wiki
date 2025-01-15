@@ -1,4 +1,4 @@
-Ici Seront noté toutes les races intelligentes existante dans notre monde.
+Ici Se trouve toutes les races intelligentes existante dans le monde.
 Par race intelligente on attends que celle ci soit capable de communiquer et vivre en communauté.
  2 exemples :
  
