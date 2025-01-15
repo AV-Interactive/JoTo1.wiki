@@ -1,0 +1,9 @@
+Les Semi-humains ont longtemps souffert depuis l'ascension des humains au pouvoir. Bien qu'ils soient dotés d'une force physique remarquable, ils peinent à rivaliser face à l'organisation et à la technologie des humains.
+
+Nés d’un croisement entre les humains et les monstres, les Semi-humains représentent une espèce profondément mystérieuse. Leur origine exacte reste floue : certains affirment qu’ils sont le fruit de manipulations magiques, tandis que d’autres croient à une évolution naturelle. Ce qui est certain, c’est que leur apparence et leurs capacités varient énormément en fonction des monstres avec lesquels ils partagent leur héritage.
+
+La majorité des Semi-humains sont issus de croisements avec des monstres dits "communs", tels que des créatures lupines, félines, reptiliennes ou volatiles. Cependant, de rares lignées présentent des traits issus d’espèces légendaires comme les dragons, les requins ou encore les ours géants tels que les grizzlis. Ces variations font des Semi-humains une espèce incroyablement diversifiée, mais aussi divisée.
+
+Cette fragmentation a été leur plus grande faiblesse : incapables de s’unir pour bâtir une véritable civilisation, ils sont restés organisés en petites communautés éparpillées. Une vulnérabilité que les humains ont rapidement exploitée, les chassant de leurs terres ou les réduisant à des conditions marginales. Aujourd’hui, la plupart des Semi-humains vivent dans la clandestinité ou survivent à la lisière de la société humaine, souvent à travers des activités criminelles.
+
+Quelques rares Semi-humains ont réussi à intégrer la civilisation humaine, mais ils demeurent des exceptions dans un monde qui les considère avec méfiance et préjugés.
